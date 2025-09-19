@@ -1,0 +1,11 @@
+# Build artifacts
+.build/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swiftpm/
+
+# macOS
+.DS_Store
